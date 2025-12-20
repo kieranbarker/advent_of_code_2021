@@ -6,3 +6,8 @@ My solutions to [Advent of Code 2021](https://adventofcode.com/2021).
 
 - [x] Part 1
 - [x] Part 2
+
+## Day 2: Dive!
+
+- [x] Part 1
+- [x] Part 2
